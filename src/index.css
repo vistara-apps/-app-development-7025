@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .container {
+    @apply max-w-5xl px-4 mx-auto;
+  }
+  
+  .grid-12 {
+    @apply grid grid-cols-12 gap-5;
+  }
+  
+  .text-display {
+    @apply text-5xl font-bold;
+  }
+  
+  .text-h1 {
+    @apply text-3xl font-bold;
+  }
+  
+  .text-h2 {
+    @apply text-2xl font-semibold;
+  }
+  
+  .text-body {
+    @apply text-base font-normal leading-7;
+  }
+}
